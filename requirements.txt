@@ -1,0 +1,10 @@
+tiktoken
+pytest
+sentence-transformers
+tiktoken
+pytest
+tiktoken
+pytest
+psycopg[binary]
+pgvector
+python-dotenv
